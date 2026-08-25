@@ -17,7 +17,7 @@ Milan, Italy. Currently finishing a BA at IULM with a thesis on designing and va
 | **Email digest in production** · runs twice a day since June with a failure alarm that reports instead of dying quietly. When the model provider deprecated the model without notice, that alarm caught it and the fix shipped verified | I maintain things, incidents included | working, in production | private: company mailbox |
 | **[calendar-voice-agent](https://github.com/alessandro-martelli/calendar-voice-agent)** · answers the phone, checks real calendar availability mid-call, books a tentative slot a human confirms | I integrate systems and put the human in the right place | working prototype | public |
 | **[claude-code-harness](https://github.com/alessandro-martelli/claude-code-harness)** · the governed development environment I work inside: hooks that enforce rules the model cannot skip, a subagent whose mandate is too narrow to drift, a checkpoint on a hidden git ref, a recurring audit | I do not just use the tools, I build the ones I am missing | working | public, generic half |
-| **[atmos](https://github.com/alessandro-martelli/atmos)** · a weather app in vanilla JS with a hand-written nowcast engine, 343 tests | I can write and test a real front end without a framework | working, still growing | public |
+| **atmos** · a weather app in vanilla JavaScript with a hand-written nowcast engine and 343 tests, no framework | I can write and test a real front end from scratch | working, still growing | private for now |
 
 Status labels mean what they say. Nothing here is called finished when it is not.
 
